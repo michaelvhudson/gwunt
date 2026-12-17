@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111411">
+  <meta name="description" content="Draw a tarot card and explore a possible interpretation. A reflective, single-card reading with 78 illustrated cards.">
+  <title>One Card — A Tarot Draw</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="One Card home">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>ONE CARD</span>
+    </a>
+    <span class="header-note">A moment for reflection</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow"><span class="eyebrow-line"></span> THE 78-CARD DECK</p>
+      <h1 id="page-title">What wants<br><em>your attention?</em></h1>
+      <p class="lede">Draw one card. Take a breath, notice what stands out, and use the interpretation as a prompt—not a prediction.</p>
+    </section>
+
+    <section class="reading-layout" aria-label="Single card reading">
+      <div class="card-stage">
+        <div id="card-placeholder" class="card-placeholder" aria-hidden="true">
+          <div class="placeholder-orbit orbit-one"></div>
+          <div class="placeholder-orbit orbit-two"></div>
+          <div class="placeholder-center">✳</div>
+          <span class="placeholder-caption">YOUR CARD AWAITS</span>
+          <span class="placeholder-count">78</span>
+        </div>
+        <img id="drawn-card-image" class="drawn-card-image" alt="" hidden>
+        <div class="stage-caption"><span class="stage-dot"></span><span id="stage-message">Take a moment, then draw when you’re ready.</span></div>
+      </div>
+
+      <div class="reading-panel">
+        <p class="eyebrow panel-eyebrow">YOUR READING</p>
+        <div id="empty-state">
+          <h2 class="panel-title">A little room<br>for the unexpected.</h2>
+          <p class="panel-copy">The deck is shuffled for you. Each card appears once before the next shuffle.</p>
+        </div>
+        <section id="result" class="result" hidden aria-live="polite" aria-atomic="true">
+          <p id="card-classification" class="card-classification"></p>
+          <h2 id="card-title" class="card-title"></h2>
+          <div class="gold-rule" aria-hidden="true"></div>
+          <h3>A possible interpretation</h3>
+          <p id="card-interpretation" class="interpretation"></p>
+          <div class="reflection-box">
+            <span class="reflection-label">REFLECTION</span>
+            <p id="card-reflection"></p>
+          </div>
+        </section>
+        <div class="actions">
+          <button id="draw-button" class="draw-button" type="button" disabled>
+            <span>Draw a card</span><span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+          <p id="deck-status" class="deck-status">Preparing the deck…</p>
+        </div>
+      </div>
+    </section>
+    <p class="closing-note">Use this reading as a starting point for your own reflection. You decide what resonates.</p>
+  </main>
+  <footer class="site-footer"><span>ONE CARD</span><span>78 illustrations · one moment at a time</span></footer>
+</body>
+</html>
