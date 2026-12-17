@@ -5,8 +5,8 @@
     "suit": null,
     "rank": "0",
     "file": "assets/cards/00_The_Fool__1700.webp",
-    "interpretation": "A fresh start, an open road, or a useful experiment may be calling. Keep your curiosity, and take a moment to check your footing.",
-    "reflection": "Where would a beginner’s mind help you?"
+    "interpretation": "Arrr, a fresh tide may be opening, though my nerves are already counting every reef. I’ll check my footing, then let curiosity take one careful step.",
+    "reflection": "Where might a beginner’s mind help me sail?"
   },
   {
     "name": "The Magician",
@@ -14,8 +14,8 @@
     "suit": null,
     "rank": "I",
     "file": "assets/cards/01_The_Magician__1008.webp",
-    "interpretation": "You have more tools and agency than you may be giving yourself credit for. Focus your attention and turn one intention into a concrete step.",
-    "reflection": "What resource can you put to use today?"
+    "interpretation": "Some days my thoughts scatter like gulls, but the tools are still in my hands. I’ll pick one intention and turn it into one small, real action, aye.",
+    "reflection": "What resource can I put to work today, matey?"
   },
   {
     "name": "The High Priestess",
@@ -23,8 +23,8 @@
     "suit": null,
     "rank": "II",
     "file": "assets/cards/02_The_High_Priestess__1292.webp",
-    "interpretation": "Some answers may be quiet or not yet ready to surface. Make room for observation, intuition, and what you have not said aloud.",
-    "reflection": "What do you notice when you stop pushing for an answer?"
+    "interpretation": "The answer may be quiet, and my mind may be too stormy to hear it just yet. I’ll make room for observation, intuition, and the words I’ve been keeping below deck.",
+    "reflection": "What do I notice when I stop demanding an answer?"
   },
   {
     "name": "The Empress",
@@ -32,8 +32,8 @@
     "suit": null,
     "rank": "III",
     "file": "assets/cards/03_The_Empress__1452.webp",
-    "interpretation": "This card points toward care, creativity, and conditions that help life grow. Invest in what is nourishing and sustainable.",
-    "reflection": "What deserves more care or room to flourish?"
+    "interpretation": "Care and creativity can help good things take root, even when I’m running low on calm. I’ll tend what nourishes me and give it room to grow at its own pace.",
+    "reflection": "What in my life needs a little more tending?"
   },
   {
     "name": "The Emperor",
@@ -41,8 +41,8 @@
     "suit": null,
     "rank": "IV",
     "file": "assets/cards/04_The_Emperor__1797.webp",
-    "interpretation": "Structure and clear boundaries can make progress possible. Consider where steadiness, responsibility, or a plan would help.",
-    "reflection": "What would benefit from a firmer structure?"
+    "interpretation": "A sturdy plan and clear boundaries can steady a choppy deck. I’ll choose one responsibility to handle, without pretending I must control every wave.",
+    "reflection": "What would benefit from a firmer rail or routine?"
   },
   {
     "name": "The Hierophant",
@@ -50,8 +50,8 @@
     "suit": null,
     "rank": "V",
     "file": "assets/cards/05_The_Hierophant__1759.webp",
-    "interpretation": "Shared wisdom, teaching, or a trusted practice may offer a useful framework. Keep what serves you, and question what does not.",
-    "reflection": "Which tradition or mentor is worth learning from?"
+    "interpretation": "A trusted teacher or practice may offer a chart through these waters. I can keep what helps me and question what does not, without shame.",
+    "reflection": "Which bit of wisdom is worth trying on my voyage?"
   },
   {
     "name": "The Lovers",
@@ -59,8 +59,8 @@
     "suit": null,
     "rank": "VI",
     "file": "assets/cards/06_The_Lovers__1302.webp",
-    "interpretation": "A meaningful choice may ask you to align your actions with your values. Look for honesty and reciprocity in connection.",
-    "reflection": "What choice would feel most true to your values?"
+    "interpretation": "A choice or bond deserves honesty and care. My feelings may pull in several directions, so I’ll look for what fits my values and offers real reciprocity.",
+    "reflection": "Which choice feels most true to the person I want to be?"
   },
   {
     "name": "The Chariot",
@@ -68,8 +68,8 @@
     "suit": null,
     "rank": "VII",
     "file": "assets/cards/07_The_Chariot__1211.webp",
-    "interpretation": "Momentum can come from holding competing forces in one direction. Decide what matters most before you accelerate.",
-    "reflection": "Where could focused effort move you forward?"
+    "interpretation": "There’s plenty of force aboard, but it needs a heading. I’ll name what matters most before asking my scattered energy to row in one direction.",
+    "reflection": "Where would a clear heading carry me forward?"
   },
   {
     "name": "Strength",
@@ -77,8 +77,8 @@
     "suit": null,
     "rank": "VIII",
     "file": "assets/cards/08_Strength__1449.webp",
-    "interpretation": "Patience and compassion may be more effective than force. You can meet a difficult situation without becoming ruled by it.",
-    "reflection": "What would calm courage look like here?"
+    "interpretation": "I needn’t wrestle every fear into silence. Patience and a gentler hand may help me meet this hard thing without letting it steer the ship.",
+    "reflection": "What might calm courage look like for me today?"
   },
   {
     "name": "The Hermit",
@@ -86,619 +86,11 @@
     "suit": null,
     "rank": "IX",
     "file": "assets/cards/09_The_Hermit__1753.webp",
-    "interpretation": "A little distance from noise may help you find your own judgment. Solitude can be useful when it is chosen, not imposed.",
-    "reflection": "What do you already know when you listen inward?"
+    "interpretation": "The noise of the crew can drown out my own judgment. A little chosen quiet may help me hear myself; I’ll remember that solitude is a shelter, not a sentence.",
+    "reflection": "What do I know when I give myself a quiet minute?"
   },
   {
     "name": "Wheel of Fortune",
     "arcana": "Major Arcana",
     "suit": null,
     "rank": "X",
-    "file": "assets/cards/10_Wheel_of_Fortune__1478.webp",
-    "interpretation": "Circumstances shift, and not every turn is under your control. Notice the pattern, then choose how you want to respond.",
-    "reflection": "What is changing, and what remains yours to influence?"
-  },
-  {
-    "name": "Justice",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XI",
-    "file": "assets/cards/11_Justice__1006.webp",
-    "interpretation": "Clarity, fairness, and accountability matter now. Try to see the situation from more than one side before deciding.",
-    "reflection": "What would a fair and honest next step be?"
-  },
-  {
-    "name": "The Hanged Man",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XII",
-    "file": "assets/cards/12_The_Hanged_Man__1063.webp",
-    "interpretation": "A pause or change of perspective may reveal something a direct push cannot. Letting go of one assumption can create room.",
-    "reflection": "What changes if you look at this from another angle?"
-  },
-  {
-    "name": "Death",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XIII",
-    "file": "assets/cards/13_Death__1696.webp",
-    "interpretation": "An ending or transition may be making space for something different. Name what is complete before deciding what to carry forward.",
-    "reflection": "What are you ready to release or let change?"
-  },
-  {
-    "name": "Temperance",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XIV",
-    "file": "assets/cards/14_Temperance__1640.webp",
-    "interpretation": "Balance can be built through small adjustments and thoughtful blending. Look for a pace that is sustainable rather than extreme.",
-    "reflection": "Where would moderation or cooperation help?"
-  },
-  {
-    "name": "The Devil",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XV",
-    "file": "assets/cards/15_The_Devil__1843.webp",
-    "interpretation": "A habit, fear, or attachment may be taking more freedom than it gives. Seeing the pattern clearly is a first step toward choice.",
-    "reflection": "What feels binding, and what need is it meeting?"
-  },
-  {
-    "name": "The Tower",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XVI",
-    "file": "assets/cards/16_The_Tower__1098.webp",
-    "interpretation": "A disruption can expose a structure that was already under strain. Focus first on what is true and what needs immediate care.",
-    "reflection": "What can be rebuilt on a more honest foundation?"
-  },
-  {
-    "name": "The Star",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XVII",
-    "file": "assets/cards/17_The_Star__1697.webp",
-    "interpretation": "Rest, hope, and a sense of possibility can return gradually. Let small acts of renewal count.",
-    "reflection": "What helps you feel replenished or connected to hope?"
-  },
-  {
-    "name": "The Moon",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XVIII",
-    "file": "assets/cards/18_The_Moon__1692.webp",
-    "interpretation": "Uncertainty, emotion, or incomplete information may color the picture. Move gently and distinguish what you know from what you fear.",
-    "reflection": "What needs more time or clearer evidence?"
-  },
-  {
-    "name": "The Sun",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XIX",
-    "file": "assets/cards/19_The_Sun__1330.webp",
-    "interpretation": "Warmth, openness, and visible progress are available to notice. Let yourself take in what is working.",
-    "reflection": "What can you appreciate without minimizing it?"
-  },
-  {
-    "name": "Judgement",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XX",
-    "file": "assets/cards/20_Judgement__1643.webp",
-    "interpretation": "A moment of review may help you answer a call to change. Learn from the past without letting it define every next step.",
-    "reflection": "What are you ready to answer or do differently?"
-  },
-  {
-    "name": "The World",
-    "arcana": "Major Arcana",
-    "suit": null,
-    "rank": "XXI",
-    "file": "assets/cards/21_The_World__1421.webp",
-    "interpretation": "A cycle may be reaching a satisfying completion. Recognize what you have brought together before beginning again.",
-    "reflection": "What deserves acknowledgment before you move on?"
-  },
-  {
-    "name": "Ace of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Ace",
-    "file": "assets/cards/22_Ace_of_Wands__1626.webp",
-    "interpretation": "A spark of energy or inspiration is available. Give it a small, practical beginning.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Two of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Two",
-    "file": "assets/cards/23_Two_of_Wands__1458.webp",
-    "interpretation": "You are weighing a possibility and a wider horizon. Planning now can make later action more deliberate.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Three of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Three",
-    "file": "assets/cards/24_Three_of_Wands__1488.webp",
-    "interpretation": "Early effort may be opening new routes. Keep looking outward and prepare for the next stage.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Four of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Four",
-    "file": "assets/cards/25_Four_of_Wands__1373.webp",
-    "interpretation": "A stable base or shared celebration deserves attention. Let a milestone strengthen your sense of belonging.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Five of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Five",
-    "file": "assets/cards/26_Five_of_Wands__1647.webp",
-    "interpretation": "Different agendas may be creating friction. Competition can be useful if everyone understands the terms.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Six of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Six",
-    "file": "assets/cards/27_Six_of_Wands__1521.webp",
-    "interpretation": "Recognition or a shared win may be within reach. Accept encouragement while remembering who helped.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Seven of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Seven",
-    "file": "assets/cards/28_Seven_of_Wands__1052.webp",
-    "interpretation": "You may need to protect a position or boundary. Stand firm, but choose the conflicts worth your energy.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Eight of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Eight",
-    "file": "assets/cards/29_Eight_of_Wands__1281.webp",
-    "interpretation": "Events may be moving quickly. Clear communication and timely action can keep momentum useful.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Nine of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Nine",
-    "file": "assets/cards/30_Nine_of_Wands__1204.webp",
-    "interpretation": "You have already weathered a lot. Stay alert, but do not mistake being tired for being defeated.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ten of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Ten",
-    "file": "assets/cards/31_Ten_of_Wands__1219.webp",
-    "interpretation": "Too many responsibilities may have accumulated. Decide what can be shared, simplified, or set down.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Page of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Page",
-    "file": "assets/cards/32_Page_of_Wands__1361.webp",
-    "interpretation": "Curiosity and enthusiasm can open a new creative path. Explore before demanding mastery from yourself.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Knight of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Knight",
-    "file": "assets/cards/33_Knight_of_Wands__1195.webp",
-    "interpretation": "Bold action can create momentum, but speed needs direction. Aim your energy before committing.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Queen of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "Queen",
-    "file": "assets/cards/34_Queen_of_Wands__1377.webp",
-    "interpretation": "Warm confidence and creative self-trust are available. Make space for others without dimming your own presence.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "King of Wands",
-    "arcana": "Minor Arcana",
-    "suit": "Wands",
-    "rank": "King",
-    "file": "assets/cards/35_King_of_Wands__1284.webp",
-    "interpretation": "A clear vision can help others move together. Lead with purpose and take responsibility for the consequences.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ace of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Ace",
-    "file": "assets/cards/36_Ace_of_Cups__1657.webp",
-    "interpretation": "Emotional openness, care, or inspiration may be beginning to flow. Notice what you are ready to receive.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Two of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Two",
-    "file": "assets/cards/37_Two_of_Cups__1846.webp",
-    "interpretation": "A connection can deepen through mutual respect and clear exchange. Look for balance, not perfect sameness.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Three of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Three",
-    "file": "assets/cards/38_Three_of_Cups__1396.webp",
-    "interpretation": "Friendship and shared joy can restore perspective. Make room for the people who celebrate with you.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Four of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Four",
-    "file": "assets/cards/39_Four_of_Cups__1210.webp",
-    "interpretation": "You may feel unmoved by the options in front of you. A pause can help you notice an offer you have overlooked.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Five of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Five",
-    "file": "assets/cards/40_Five_of_Cups__1899.webp",
-    "interpretation": "Disappointment deserves acknowledgment, though it may not be the whole story. Notice what support remains.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Six of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Six",
-    "file": "assets/cards/41_Six_of_Cups__1221.webp",
-    "interpretation": "Memory, generosity, or a familiar connection may offer comfort. Let the past inform you without asking it to repeat.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Seven of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Seven",
-    "file": "assets/cards/42_Seven_of_Cups__1185.webp",
-    "interpretation": "Many appealing possibilities can blur what you actually want. Separate a real opportunity from a passing fantasy.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Eight of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Eight",
-    "file": "assets/cards/43_Eight_of_Cups__1186.webp",
-    "interpretation": "Leaving an unfulfilling situation can be a thoughtful choice. Give yourself permission to seek deeper meaning.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Nine of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Nine",
-    "file": "assets/cards/44_Nine_of_Cups__1857.webp",
-    "interpretation": "Enjoyment and personal satisfaction are worth recognizing. Ask what contentment means beyond having more.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ten of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Ten",
-    "file": "assets/cards/45_Ten_of_Cups__1897.webp",
-    "interpretation": "Belonging and emotional support can be built through everyday acts. Appreciate the relationships that feel safe and mutual.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Page of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Page",
-    "file": "assets/cards/46_Page_of_Cups__1624.webp",
-    "interpretation": "Stay open to a feeling, message, or creative idea that is just beginning. Curiosity can be more useful than certainty.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Knight of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Knight",
-    "file": "assets/cards/47_Knight_of_Cups__1525.webp",
-    "interpretation": "An invitation or ideal may feel compelling. Let sincerity guide you, and check whether actions match the promise.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Queen of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "Queen",
-    "file": "assets/cards/48_Queen_of_Cups__1416.webp",
-    "interpretation": "Compassion and emotional insight can help you respond with care. Keep your own needs in the picture, too.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "King of Cups",
-    "arcana": "Minor Arcana",
-    "suit": "Cups",
-    "rank": "King",
-    "file": "assets/cards/49_King_of_Cups__1245.webp",
-    "interpretation": "Emotional steadiness is a strength. You can make room for feeling while choosing a measured response.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ace of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Ace",
-    "file": "assets/cards/50_Ace_of_Swords__1562.webp",
-    "interpretation": "A clear idea or honest conversation can cut through confusion. Use clarity to open a path, not just to win an argument.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Two of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Two",
-    "file": "assets/cards/51_Two_of_Swords__1273.webp",
-    "interpretation": "A decision may feel suspended between competing options. Identify what information or value you are avoiding.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Three of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Three",
-    "file": "assets/cards/52_Three_of_Swords__1201.webp",
-    "interpretation": "Hurt or grief may need to be named before it can ease. Give the feeling space without treating it as the whole future.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Four of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Four",
-    "file": "assets/cards/53_Four_of_Swords__1252.webp",
-    "interpretation": "Rest and recovery are part of progress. A deliberate pause may help you return with better judgment.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Five of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Five",
-    "file": "assets/cards/54_Five_of_Swords__1433.webp",
-    "interpretation": "A conflict may have costs even if someone appears to win. Consider whether the outcome is worth the strain.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Six of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Six",
-    "file": "assets/cards/55_Six_of_Swords__1108.webp",
-    "interpretation": "You may be moving away from a difficult stretch toward calmer conditions. Take what you learned and let the transition take time.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Seven of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Seven",
-    "file": "assets/cards/56_Seven_of_Swords__2056.webp",
-    "interpretation": "A private plan or indirect approach may be in play. Be strategic, but consider where openness would build more trust.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Eight of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Eight",
-    "file": "assets/cards/57_Eight_of_Swords__1906.webp",
-    "interpretation": "A sense of being stuck may be narrowing your choices. Test one assumption and look for a small opening.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Nine of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Nine",
-    "file": "assets/cards/58_Nine_of_Swords__1707.webp",
-    "interpretation": "Worry can grow louder in isolation. Separate what has happened from what you fear may happen, and seek support if needed.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ten of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Ten",
-    "file": "assets/cards/59_Ten_of_Swords__1326.webp",
-    "interpretation": "A painful chapter may be reaching its limit. Let the ending be real, then focus on the first manageable step beyond it.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Page of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Page",
-    "file": "assets/cards/60_Page_of_Swords__1300.webp",
-    "interpretation": "Questions and new information deserve attention. Stay curious, verify what you hear, and speak with care.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Knight of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Knight",
-    "file": "assets/cards/61_Knight_of_Swords__1285.webp",
-    "interpretation": "Direct, fast action may be tempting. Make sure urgency is serving a considered goal rather than outrunning it.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Queen of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "Queen",
-    "file": "assets/cards/62_Queen_of_Swords__1213.webp",
-    "interpretation": "Discernment and clear boundaries can protect what matters. Be honest without turning directness into distance.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "King of Swords",
-    "arcana": "Minor Arcana",
-    "suit": "Swords",
-    "rank": "King",
-    "file": "assets/cards/63_King_of_Swords__1459.webp",
-    "interpretation": "Reasoned judgment can bring order to a complicated choice. Use evidence and keep the human consequences in view.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ace of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Ace",
-    "file": "assets/cards/64_Ace_of_Pentacles__1327.webp",
-    "interpretation": "A practical opportunity or resource may be taking shape. Give it a grounded first step and see what can grow.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Two of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Two",
-    "file": "assets/cards/65_Two_of_Pentacles__2044.webp",
-    "interpretation": "Several demands may need to be balanced. Adjust your pace and decide what deserves priority now.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Three of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Three",
-    "file": "assets/cards/66_Three_of_Pentacles__1316.webp",
-    "interpretation": "Skill grows through collaboration and careful work. Make the standards clear and value each person’s contribution.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Four of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Four",
-    "file": "assets/cards/67_Four_of_Pentacles__1858.webp",
-    "interpretation": "Security matters, but holding too tightly can limit movement. Notice where protection has become restriction.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Five of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Five",
-    "file": "assets/cards/68_Five_of_Pentacles__1891.webp",
-    "interpretation": "A difficult stretch can feel isolating. Look for concrete help and remember that needing support is not failure.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Six of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Six",
-    "file": "assets/cards/69_Six_of_Pentacles__1487.webp",
-    "interpretation": "Giving and receiving work best when the exchange is fair. Be clear about needs, limits, and what is being offered.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Seven of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Seven",
-    "file": "assets/cards/70_Seven_of_Pentacles__1322.webp",
-    "interpretation": "Progress may be slower than you hoped. Review what is growing, adjust your approach, and give sound work time.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Eight of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Eight",
-    "file": "assets/cards/71_Eight_of_Pentacles__1271.webp",
-    "interpretation": "Patient practice can turn effort into craft. Focus on the next improvement rather than instant recognition.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Nine of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Nine",
-    "file": "assets/cards/72_Nine_of_Pentacles__1384.webp",
-    "interpretation": "Self-reliance and earned comfort are worth appreciating. Enjoy what you have built while staying connected to others.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Ten of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Ten",
-    "file": "assets/cards/73_Ten_of_Pentacles__1911.webp",
-    "interpretation": "Long-term security can come from shared resources, relationships, or work that lasts. Consider what you want to pass on.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Page of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Page",
-    "file": "assets/cards/74_Page_of_Pentacles__1772.webp",
-    "interpretation": "A practical learning opportunity may be worth pursuing. Begin with curiosity and a plan you can sustain.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Knight of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Knight",
-    "file": "assets/cards/75_Knight_of_Pentacles__1770.webp",
-    "interpretation": "Steady, reliable progress is more useful than a dramatic sprint. Keep showing up and adapt when the facts change.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "Queen of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "Queen",
-    "file": "assets/cards/76_Queen_of_Pentacles__1514.webp",
-    "interpretation": "Care can be expressed through practical support and attention to everyday needs. Include yourself in that care.",
-    "reflection": "What does this card invite you to notice or try?"
-  },
-  {
-    "name": "King of Pentacles",
-    "arcana": "Minor Arcana",
-    "suit": "Pentacles",
-    "rank": "King",
-    "file": "assets/cards/77_King_of_Pentacles__1532.webp",
-    "interpretation": "Good stewardship combines patience with sound decisions. Build stability in a way that remains generous and adaptable.",
-    "reflection": "What does this card invite you to notice or try?"
-  }
-]
