@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111411">
-  <meta name="description" content="Draw a tarot card and explore a possible interpretation. A reflective, single-card reading with 78 illustrated cards.">
-  <title>One Card — A Tarot Draw</title>
+  <meta name="description" content="Draw yerself a Gwunt card and discover your definite future. A single-card reading with 78 Scenes of Gwunt.">
+  <title>One Card — A Gwunt Realized</title>
   <link rel="stylesheet" href="./styles.css">
   <script src="./app.js" defer></script>
 </head>
@@ -15,45 +15,42 @@
   <header class="site-header">
     <a class="brand" href="./" aria-label="One Card home">
       <span class="brand-mark" aria-hidden="true">✳</span>
-      <span>ONE CARD</span>
+      <span>GWUNT: Your future, guaranteed</span>
     </a>
-    <span class="header-note">A moment for reflection</span>
+    <span class="header-note">What unknown futures are held within the cards' gentle whisper?</span>
   </header>
 
   <main class="page-shell">
     <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow"><span class="eyebrow-line"></span> THE 78-CARD DECK</p>
-      <h1 id="page-title">What wants<br><em>your attention?</em></h1>
-      <p class="lede">Draw one card. Take a breath, notice what stands out, and use the interpretation as a prompt—not a prediction.</p>
+      <p class="eyebrow"><span class="eyebrow-line"></span> 78 Options, 100% GWUNT</p>
+      <h1 id="page-title">Who wants<br><em>some GWUNT?</em></h1>
+      <p class="lede">Gwunt one card. Gwunt a breath, notice what stands out, and let this humble game take the reins.</p>
     </section>
 
     <section class="reading-layout" aria-label="Single card reading">
       <div class="card-stage">
-        <div id="card-placeholder" class="card-placeholder" aria-hidden="true">
-          <div class="placeholder-orbit orbit-one"></div>
-          <div class="placeholder-orbit orbit-two"></div>
-          <div class="placeholder-center">✳</div>
-          <span class="placeholder-caption">YOUR CARD AWAITS</span>
-          <span class="placeholder-count">78</span>
+        <div id="card-placeholder" class="card-placeholder" role="img" aria-label="GWUNT card back: a rider overlooking a stormy mountain landscape">
+          <img class="card-back-art" src="./assets/card-back.webp" alt="">
+          <span class="placeholder-title" aria-hidden="true">GWUNT</span>
         </div>
         <img id="drawn-card-image" class="drawn-card-image" alt="" hidden>
-        <div class="stage-caption"><span class="stage-dot"></span><span id="stage-message">Take a moment, then draw when you’re ready.</span></div>
+        <div class="stage-caption"><span class="stage-dot"></span><span id="stage-message">Release control of your life, relax your sphincter, then GWUNT when you’re ready.</span></div>
       </div>
 
       <div class="reading-panel">
-        <p class="eyebrow panel-eyebrow">YOUR READING</p>
+        <p class="eyebrow panel-eyebrow">WHAT SAYS THE HEART OF THE CARDS</p>
         <div id="empty-state">
-          <h2 class="panel-title">A little room<br>for the unexpected.</h2>
-          <p class="panel-copy">The deck is shuffled for you. Each card appears once before the next shuffle.</p>
+          <h2 class="panel-title">Give your life<br> that <em>zesty</em> GWUNT kick.</h2>
+          <p class="panel-copy">We've gone before ye to mix up this deck. Fate makes no mistakes, so your gwunting order is set.</p>
         </div>
         <section id="result" class="result" hidden aria-live="polite" aria-atomic="true">
           <p id="card-classification" class="card-classification"></p>
           <h2 id="card-title" class="card-title"></h2>
           <div class="gold-rule" aria-hidden="true"></div>
-          <h3>A possible interpretation</h3>
+          <h3>The genteel whispers seek to tell ye:</h3>
           <p id="card-interpretation" class="interpretation"></p>
           <div class="reflection-box">
-            <span class="reflection-label">REFLECTION</span>
+            <span class="reflection-label">DON'T GET TOO BIG FOR YER BRITCHES</span>
             <p id="card-reflection"></p>
           </div>
         </section>
@@ -61,12 +58,12 @@
           <button id="draw-button" class="draw-button" type="button" disabled>
             <span>Draw a card</span><span class="button-arrow" aria-hidden="true">↗</span>
           </button>
-          <p id="deck-status" class="deck-status">Preparing the deck…</p>
+          <p id="deck-status" class="deck-status">Ensuring full girth…</p>
         </div>
       </div>
     </section>
-    <p class="closing-note">Use this reading as a starting point for your own reflection. You decide what resonates.</p>
+    <p class="closing-note">This be your future. The cards have decided. Best not to argue with it at this point.</p>
   </main>
-  <footer class="site-footer"><span>ONE CARD</span><span>78 illustrations · one moment at a time</span></footer>
+  <footer class="site-footer"><span>ONE CARD</span><span>78 possible futures · one gwunt at a time</span></footer>
 </body>
 </html>
