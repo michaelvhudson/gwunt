@@ -94,3 +94,611 @@
     "arcana": "Major Arcana",
     "suit": null,
     "rank": "X",
+    "file": "assets/cards/10_Wheel_of_Fortune__1478.webp",
+    "interpretation": "The tide turns whether I command it or not. I’ll notice the pattern, take a breath through the uncertainty, and choose the part that is still mine to steer.",
+    "reflection": "What is changing, and what can I still influence?"
+  },
+  {
+    "name": "Justice",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XI",
+    "file": "assets/cards/11_Justice__1006.webp",
+    "interpretation": "Fairness and clear facts matter, especially when my mind is filling gaps with guesses. I’ll hear more than one side and choose an honest next step.",
+    "reflection": "What would be the fairest course I can take?"
+  },
+  {
+    "name": "The Hanged Man",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XII",
+    "file": "assets/cards/12_The_Hanged_Man__1063.webp",
+    "interpretation": "Pushing harder may only wear me raw. A pause and a changed angle could reveal what the storm has hidden from me.",
+    "reflection": "What might I see if I turn this problem around?"
+  },
+  {
+    "name": "Death",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XIII",
+    "file": "assets/cards/13_Death__1696.webp",
+    "interpretation": "Something may be ending, and even a needed change can unsettle me. I’ll name what is truly finished, grieve it if I must, and decide what deserves a place on the next voyage.",
+    "reflection": "What am I ready to let go of, or let become different?"
+  },
+  {
+    "name": "Temperance",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XIV",
+    "file": "assets/cards/14_Temperance__1640.webp",
+    "interpretation": "I don’t have to swing from full sail to dead calm. Small adjustments, patience, and a steady pace may help me find a balance I can actually keep.",
+    "reflection": "Where could I use a gentler, steadier measure?"
+  },
+  {
+    "name": "The Devil",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XV",
+    "file": "assets/cards/15_The_Devil__1843.webp",
+    "interpretation": "A habit or fear may promise comfort while tightening its grip. I’ll look at the bargain without calling myself bad; seeing the chain is the first chance to loosen it.",
+    "reflection": "What feels binding, and what need is it trying to meet?"
+  },
+  {
+    "name": "The Tower",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XVI",
+    "file": "assets/cards/16_The_Tower__1098.webp",
+    "interpretation": "A sudden squall can show which boards were already cracked. I’ll tend to what needs care right now, then rebuild from what is true instead of what I hoped was true.",
+    "reflection": "What can I rebuild on firmer ground?"
+  },
+  {
+    "name": "The Star",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XVII",
+    "file": "assets/cards/17_The_Star__1697.webp",
+    "interpretation": "Hope needn’t arrive like a cannon blast; it can return in small, quiet drops. I’ll let rest and one kind thing count as signs of renewal.",
+    "reflection": "What gives me even a little bit of hope or rest?"
+  },
+  {
+    "name": "The Moon",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XVIII",
+    "file": "assets/cards/18_The_Moon__1692.webp",
+    "interpretation": "The fog is thick, and my fears may be painting shapes on it. I’ll move gently, separate what I know from what I dread, and wait for clearer water before I decide.",
+    "reflection": "What do I know for certain, and what am I still guessing?"
+  },
+  {
+    "name": "The Sun",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XIX",
+    "file": "assets/cards/19_The_Sun__1330.webp",
+    "interpretation": "A little light is breaking through, and I’m allowed to notice it without explaining it away. I’ll take in what’s working and let myself enjoy a clear patch of sky.",
+    "reflection": "What good thing can I let myself appreciate today?"
+  },
+  {
+    "name": "Judgement",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XX",
+    "file": "assets/cards/20_Judgement__1643.webp",
+    "interpretation": "The past is calling for a review, not a life sentence. I can learn from my old course, answer what matters now, and try a different tack without condemning myself.",
+    "reflection": "What am I ready to answer or do differently?"
+  },
+  {
+    "name": "The World",
+    "arcana": "Major Arcana",
+    "suit": null,
+    "rank": "XXI",
+    "file": "assets/cards/21_The_World__1421.webp",
+    "interpretation": "A long voyage may be reaching harbor, even if my mind has already rushed toward the next storm. I’ll mark what I’ve completed and let that count before sailing on.",
+    "reflection": "What deserves to be celebrated before I set sail again?"
+  },
+  {
+    "name": "Ace of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Ace",
+    "file": "assets/cards/22_Ace_of_Wands__1626.webp",
+    "interpretation": "A spark of inspiration has found me, and I needn’t turn it into a grand plan this minute. I’ll give it one small beginning and see how it catches.",
+    "reflection": "What small first step could I take with this spark?"
+  },
+  {
+    "name": "Two of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Two",
+    "file": "assets/cards/23_Two_of_Wands__1458.webp",
+    "interpretation": "I’m eyeing a wider horizon, while part of me worries about every possible reef. A bit of planning can help me choose a direction without demanding certainty first.",
+    "reflection": "What future possibility is worth charting?"
+  },
+  {
+    "name": "Three of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Three",
+    "file": "assets/cards/24_Three_of_Wands__1488.webp",
+    "interpretation": "My earlier efforts may be opening new routes. I’ll keep looking outward, even if waiting makes my thoughts race, and prepare for the next stage.",
+    "reflection": "What can I prepare while the next opportunity is on its way?"
+  },
+  {
+    "name": "Four of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Four",
+    "file": "assets/cards/25_Four_of_Wands__1373.webp",
+    "interpretation": "A safe harbor or shared celebration is worth noticing. I’ll let myself enjoy the crew and the milestone, even if my mind says I should already be moving on.",
+    "reflection": "Who helps me feel welcome aboard?"
+  },
+  {
+    "name": "Five of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Five",
+    "file": "assets/cards/26_Five_of_Wands__1647.webp",
+    "interpretation": "The crew’s clashing plans are making a racket in my head. Friction can be useful if we know the rules; I’ll sort the real issue from the noise.",
+    "reflection": "Which disagreement is worth my energy to work through?"
+  },
+  {
+    "name": "Six of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Six",
+    "file": "assets/cards/27_Six_of_Wands__1521.webp",
+    "interpretation": "A win or kind word may be coming my way. I’ll try to receive the praise without brushing it off, and remember the hands that helped haul the sail.",
+    "reflection": "What effort can I let myself feel proud of?"
+  },
+  {
+    "name": "Seven of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Seven",
+    "file": "assets/cards/28_Seven_of_Wands__1052.webp",
+    "interpretation": "I may need to hold a boundary, even while my nerves tell me every challenge is an emergency. I’ll stand firm and save my strength for what truly matters.",
+    "reflection": "What boundary would protect my peace or values?"
+  },
+  {
+    "name": "Eight of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Eight",
+    "file": "assets/cards/29_Eight_of_Wands__1281.webp",
+    "interpretation": "The messages and events are coming in fast, and my thoughts may race to keep up. I’ll pause long enough to make one clear reply and use the momentum well.",
+    "reflection": "What needs timely action, and what can wait?"
+  },
+  {
+    "name": "Nine of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Nine",
+    "file": "assets/cards/30_Nine_of_Wands__1204.webp",
+    "interpretation": "I’m tired from weathering so much, but tired isn’t the same as beaten. I’ll stay attentive, let someone share the watch, and not mistake every shadow for a new attack.",
+    "reflection": "Where can I ask for help while I keep going?"
+  },
+  {
+    "name": "Ten of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Ten",
+    "file": "assets/cards/31_Ten_of_Wands__1219.webp",
+    "interpretation": "I’ve piled too many duties on my own shoulders, and the load is making my mind noisier. I’ll sort what can be shared, simplified, or left ashore.",
+    "reflection": "What burden could I hand to a willing crewmate?"
+  },
+  {
+    "name": "Page of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Page",
+    "file": "assets/cards/32_Page_of_Wands__1361.webp",
+    "interpretation": "A curious idea is waving from the shore. I can explore it without demanding that I master it before sundown.",
+    "reflection": "What would I like to try just for the discovery?"
+  },
+  {
+    "name": "Knight of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Knight",
+    "file": "assets/cards/33_Knight_of_Wands__1195.webp",
+    "interpretation": "I’m itching to charge ahead, and that fire can help if I give it a heading. I’ll aim my boldness before I leap aboard the next adventure.",
+    "reflection": "Where can I put my energy to good use?"
+  },
+  {
+    "name": "Queen of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "Queen",
+    "file": "assets/cards/34_Queen_of_Wands__1377.webp",
+    "interpretation": "There’s warmth and courage in me, even on days my confidence wavers. I can make room for the crew without hiding my own light.",
+    "reflection": "How can I show up with confidence and kindness?"
+  },
+  {
+    "name": "King of Wands",
+    "arcana": "Minor Arcana",
+    "suit": "Wands",
+    "rank": "King",
+    "file": "assets/cards/35_King_of_Wands__1284.webp",
+    "interpretation": "A vision can gather the crew, but I don’t have to carry the whole ship alone. I’ll lead with purpose and own the wake my choices leave behind.",
+    "reflection": "What vision is worth taking responsibility for?"
+  },
+  {
+    "name": "Ace of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Ace",
+    "file": "assets/cards/36_Ace_of_Cups__1657.webp",
+    "interpretation": "A feeling or creative current is beginning to flow. I’ll let myself receive it without needing to know where the tide will carry me yet.",
+    "reflection": "What am I ready to welcome into my heart?"
+  },
+  {
+    "name": "Two of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Two",
+    "file": "assets/cards/37_Two_of_Cups__1846.webp",
+    "interpretation": "A bond can deepen when both sides meet with respect. I’ll look for honest exchange and remember that closeness needn’t mean losing myself.",
+    "reflection": "Where do I feel met with care and reciprocity?"
+  },
+  {
+    "name": "Three of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Three",
+    "file": "assets/cards/38_Three_of_Cups__1396.webp",
+    "interpretation": "The crew’s laughter can lift a heavy watch. I’ll make room for the friends who share joy with me and let connection steady my spirits.",
+    "reflection": "Who could I share a small joy with?"
+  },
+  {
+    "name": "Four of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Four",
+    "file": "assets/cards/39_Four_of_Cups__1210.webp",
+    "interpretation": "Nothing on offer seems to reach me just now, and that numb or restless feeling is real. I’ll pause before deciding there’s nothing worth noticing.",
+    "reflection": "What offer or kindness might I be overlooking?"
+  },
+  {
+    "name": "Five of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Five",
+    "file": "assets/cards/40_Five_of_Cups__1899.webp",
+    "interpretation": "There’s a loss here, and I don’t have to pretend it doesn’t hurt. When I’m ready, I’ll look for the care and support that remain within reach.",
+    "reflection": "What support is still near, even while I grieve?"
+  },
+  {
+    "name": "Six of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Six",
+    "file": "assets/cards/41_Six_of_Cups__1221.webp",
+    "interpretation": "An old memory or familiar face may bring comfort. I’ll enjoy what’s tender in the past without asking it to sail back exactly as it was.",
+    "reflection": "Which memory brings warmth without keeping me anchored?"
+  },
+  {
+    "name": "Seven of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Seven",
+    "file": "assets/cards/42_Seven_of_Cups__1185.webp",
+    "interpretation": "So many glittering possibilities are making my head spin. I’ll sort the real chances from the daydreams and choose by what matters to me.",
+    "reflection": "Which possibility fits my needs beyond the first flash of excitement?"
+  },
+  {
+    "name": "Eight of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Eight",
+    "file": "assets/cards/43_Eight_of_Cups__1186.webp",
+    "interpretation": "Leaving an unfulfilling port can feel frightening, even when I know why I’m going. I’ll honor the search for something deeper and take the next step at my own pace.",
+    "reflection": "What am I outgrowing, and what am I hoping to find?"
+  },
+  {
+    "name": "Nine of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Nine",
+    "file": "assets/cards/44_Nine_of_Cups__1857.webp",
+    "interpretation": "There’s something here I can enjoy, even if my mind keeps scanning for what’s missing. I’ll let satisfaction have a seat at my table for a while.",
+    "reflection": "What would contentment look like if I stopped moving the goalpost?"
+  },
+  {
+    "name": "Ten of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Ten",
+    "file": "assets/cards/45_Ten_of_Cups__1897.webp",
+    "interpretation": "Belonging is built from small, safe exchanges with the crew. I’ll notice the relationships that let me be honest and still feel welcome aboard.",
+    "reflection": "Where do I feel safe enough to be myself?"
+  },
+  {
+    "name": "Page of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Page",
+    "file": "assets/cards/46_Page_of_Cups__1624.webp",
+    "interpretation": "A tender feeling or odd little idea is tapping at my cabin door. I’ll stay curious and give it a gentle hearing before I dismiss it.",
+    "reflection": "What feeling or creative thought wants my attention?"
+  },
+  {
+    "name": "Knight of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Knight",
+    "file": "assets/cards/47_Knight_of_Cups__1525.webp",
+    "interpretation": "An invitation or ideal is tugging at my heart. I’ll stay open to it while checking whether the promise and the actions sail together.",
+    "reflection": "What would sincerity look like in this invitation?"
+  },
+  {
+    "name": "Queen of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "Queen",
+    "file": "assets/cards/48_Queen_of_Cups__1416.webp",
+    "interpretation": "I can meet a feeling with compassion without letting it flood the whole deck. I’ll listen inward and keep my own needs aboard, too.",
+    "reflection": "What feeling needs kindness rather than judgment?"
+  },
+  {
+    "name": "King of Cups",
+    "arcana": "Minor Arcana",
+    "suit": "Cups",
+    "rank": "King",
+    "file": "assets/cards/49_King_of_Cups__1245.webp",
+    "interpretation": "Strong feelings can be aboard without taking the helm. I’ll make space for them, breathe, and choose a measured response when I’m ready.",
+    "reflection": "How can I honor my feelings and still steer steadily?"
+  },
+  {
+    "name": "Ace of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Ace",
+    "file": "assets/cards/50_Ace_of_Swords__1562.webp",
+    "interpretation": "A clear thought or honest talk may cut through the fog. I’ll use that clarity to open a path, not to sharpen another blade.",
+    "reflection": "What truth would help me see the next step?"
+  },
+  {
+    "name": "Two of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Two",
+    "file": "assets/cards/51_Two_of_Swords__1273.webp",
+    "interpretation": "I’m caught between two courses, and the pressure to choose is making the water blur. I’ll name what I’m avoiding and find out what information I still need.",
+    "reflection": "What would help me make this choice with more peace?"
+  },
+  {
+    "name": "Three of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Three",
+    "file": "assets/cards/52_Three_of_Swords__1201.webp",
+    "interpretation": "This hurt needs a name before it can begin to mend. I’ll let grief have room without mistaking today’s pain for the whole voyage ahead.",
+    "reflection": "What part of this hurt needs to be acknowledged?"
+  },
+  {
+    "name": "Four of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Four",
+    "file": "assets/cards/53_Four_of_Swords__1252.webp",
+    "interpretation": "My mind and body need a quiet watch. Rest isn’t desertion; it may be what lets me return with a steadier hand.",
+    "reflection": "What kind of rest would actually restore me?"
+  },
+  {
+    "name": "Five of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Five",
+    "file": "assets/cards/54_Five_of_Swords__1433.webp",
+    "interpretation": "Even a victory can leave the crew bruised. I’ll ask what this conflict is costing me and whether another way forward is possible.",
+    "reflection": "What matters more to me than winning this argument?"
+  },
+  {
+    "name": "Six of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Six",
+    "file": "assets/cards/55_Six_of_Swords__1108.webp",
+    "interpretation": "I may be sailing away from a rough stretch toward calmer water. I’ll carry what I’ve learned and let the crossing take the time it takes.",
+    "reflection": "What can I leave behind as I move toward calmer waters?"
+  },
+  {
+    "name": "Seven of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Seven",
+    "file": "assets/cards/56_Seven_of_Swords__2056.webp",
+    "interpretation": "A quiet plan may be useful, but secrecy can tangle my thoughts. I’ll be strategic and notice where honest words would build more trust.",
+    "reflection": "Where would a little more openness make things easier?"
+  },
+  {
+    "name": "Eight of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Eight",
+    "file": "assets/cards/57_Eight_of_Swords__1906.webp",
+    "interpretation": "I feel boxed in, and fear is drawing the bars darker. I’ll test one assumption and look for one opening before I decide there’s no way out.",
+    "reflection": "What small choice is still mine to make?"
+  },
+  {
+    "name": "Nine of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Nine",
+    "file": "assets/cards/58_Nine_of_Swords__1707.webp",
+    "interpretation": "Worry grows teeth in the dark, but not every frightening thought is a forecast. I’ll separate what happened from what I fear, and reach for a trusted hand if I need one.",
+    "reflection": "What do I know, and what is my worry adding to the tale?"
+  },
+  {
+    "name": "Ten of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Ten",
+    "file": "assets/cards/59_Ten_of_Swords__1326.webp",
+    "interpretation": "This ending hurts, and I won’t ask myself to call it easy. When I can, I’ll look for the first small step beyond the wreckage.",
+    "reflection": "What is one manageable thing I can do after this ending?"
+  },
+  {
+    "name": "Page of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Page",
+    "file": "assets/cards/60_Page_of_Swords__1300.webp",
+    "interpretation": "Questions and new facts are stirring the wind. I’ll stay curious, check my sources, and speak plainly without letting suspicion take command.",
+    "reflection": "What do I need to verify before I decide?"
+  },
+  {
+    "name": "Knight of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Knight",
+    "file": "assets/cards/61_Knight_of_Swords__1285.webp",
+    "interpretation": "I want to race straight into the squall. Before I charge, I’ll check that urgency is serving my purpose and not outrunning my judgment.",
+    "reflection": "What goal deserves my direct action right now?"
+  },
+  {
+    "name": "Queen of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "Queen",
+    "file": "assets/cards/62_Queen_of_Swords__1213.webp",
+    "interpretation": "Clear boundaries can protect what matters, even when I’m tempted to shut every hatch. I’ll be truthful and direct while leaving room for connection.",
+    "reflection": "What do I need to say plainly and kindly?"
+  },
+  {
+    "name": "King of Swords",
+    "arcana": "Minor Arcana",
+    "suit": "Swords",
+    "rank": "King",
+    "file": "assets/cards/63_King_of_Swords__1459.webp",
+    "interpretation": "Reason can help me sort a tangled chart. I’ll use the evidence I have, stay open to what I don’t know, and remember the people affected by my call.",
+    "reflection": "What decision needs clear thinking and a human touch?"
+  },
+  {
+    "name": "Ace of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Ace",
+    "file": "assets/cards/64_Ace_of_Pentacles__1327.webp",
+    "interpretation": "A practical chance or resource may be landing in my palm. I’ll give it a grounded first step and see what can grow from there.",
+    "reflection": "What small, real opportunity can I invest in?"
+  },
+  {
+    "name": "Two of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Two",
+    "file": "assets/cards/65_Two_of_Pentacles__2044.webp",
+    "interpretation": "Several demands are bobbing about at once, and I can’t keep every plate spinning forever. I’ll adjust my pace and choose what needs tending first.",
+    "reflection": "What can wait while I steady the load?"
+  },
+  {
+    "name": "Three of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Three",
+    "file": "assets/cards/66_Three_of_Pentacles__1316.webp",
+    "interpretation": "Good work grows when the crew shares skill and knows the plan. I’ll ask for clear standards and value each person’s contribution—including mine.",
+    "reflection": "Where could teamwork make this work stronger?"
+  },
+  {
+    "name": "Four of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Four",
+    "file": "assets/cards/67_Four_of_Pentacles__1858.webp",
+    "interpretation": "I want to keep what feels safe close at hand. I’ll notice when protecting my stores has turned into a lock that keeps me from living.",
+    "reflection": "What am I holding tightly, and what am I afraid of losing?"
+  },
+  {
+    "name": "Five of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Five",
+    "file": "assets/cards/68_Five_of_Pentacles__1891.webp",
+    "interpretation": "This stretch feels cold and lonely, but needing help doesn’t make me a burden. I’ll look for practical support and let a crewmate know I’m struggling.",
+    "reflection": "What concrete help could I ask for today?"
+  },
+  {
+    "name": "Six of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Six",
+    "file": "assets/cards/69_Six_of_Pentacles__1487.webp",
+    "interpretation": "Giving and receiving should leave room for dignity on both sides. I’ll be clear about what I can offer, what I need, and where the exchange feels fair.",
+    "reflection": "Where could I ask for a fairer exchange?"
+  },
+  {
+    "name": "Seven of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Seven",
+    "file": "assets/cards/70_Seven_of_Pentacles__1322.webp",
+    "interpretation": "The crop won’t answer to my anxious clock. I’ll look at what’s growing, change what needs tending, and give sound work time to take root.",
+    "reflection": "What progress can I recognize, even if it’s slow?"
+  },
+  {
+    "name": "Eight of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Eight",
+    "file": "assets/cards/71_Eight_of_Pentacles__1271.webp",
+    "interpretation": "Practice can steady a jumpy mind and turn effort into craft. I’ll focus on the next small improvement rather than demanding instant mastery.",
+    "reflection": "What skill could I strengthen through patient practice?"
+  },
+  {
+    "name": "Nine of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Nine",
+    "file": "assets/cards/72_Nine_of_Pentacles__1384.webp",
+    "interpretation": "I’ve built some comfort and independence, and I’m allowed to enjoy them. I’ll take pride in my work without shutting the crew out.",
+    "reflection": "What have I built that I can appreciate today?"
+  },
+  {
+    "name": "Ten of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Ten",
+    "file": "assets/cards/73_Ten_of_Pentacles__1911.webp",
+    "interpretation": "Security can be made from shared work, care, and what lasts beyond one voyage. I’ll think about what I want to preserve and pass along.",
+    "reflection": "What kind of legacy do I want to leave my crew?"
+  },
+  {
+    "name": "Page of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Page",
+    "file": "assets/cards/74_Page_of_Pentacles__1772.webp",
+    "interpretation": "There’s a practical lesson or fresh start worth exploring. I’ll make a steady plan and begin before my doubts demand a perfect chart.",
+    "reflection": "What could I learn by taking the first small step?"
+  },
+  {
+    "name": "Knight of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Knight",
+    "file": "assets/cards/75_Knight_of_Pentacles__1770.webp",
+    "interpretation": "Slow and dependable progress still gets a ship to port. I’ll keep showing up, take breaks when I need them, and adjust course when the facts change.",
+    "reflection": "What routine would help me keep moving without burning out?"
+  },
+  {
+    "name": "Queen of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "Queen",
+    "file": "assets/cards/76_Queen_of_Pentacles__1514.webp",
+    "interpretation": "Care can look like food, shelter, and tending the everyday things. I’ll offer that care to myself as well as the people in my crew.",
+    "reflection": "What practical kindness can I give myself today?"
+  },
+  {
+    "name": "King of Pentacles",
+    "arcana": "Minor Arcana",
+    "suit": "Pentacles",
+    "rank": "King",
+    "file": "assets/cards/77_King_of_Pentacles__1532.webp",
+    "interpretation": "Good stewardship means building stability without gripping the wheel till my hands ache. I’ll make a patient choice that leaves room for generosity and change.",
+    "reflection": "What would steady, generous leadership look like here?"
+  }
+]
