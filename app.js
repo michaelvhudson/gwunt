@@ -26,8 +26,8 @@ function shuffle(items) {
 function remainingLabel() {
   const remaining = drawPile.length;
   statusText.textContent = remaining === 0
-    ? 'All 78 cards drawn · draw again to reshuffle'
-    : `${remaining} ${remaining === 1 ? 'card' : 'cards'} remaining in this shuffle`;
+    ? 'No gwunt has been unturne · draw yerself another to reshuffle'
+    : `${remaining} ${remaining === 1 ? 'card' : 'cards'} whispers remaining`;
 }
 
 function renderCard(card) {
@@ -42,8 +42,8 @@ function renderCard(card) {
   title.textContent = card.name;
   interpretation.textContent = card.interpretation;
   reflection.textContent = card.reflection;
-  stageMessage.textContent = 'A card from your current shuffle.';
-  drawButton.querySelector('span:first-child').textContent = drawPile.length === 0 ? 'Shuffle and draw' : 'Draw another card';
+  stageMessage.textContent = 'The current voice whispering in my ear.';
+  drawButton.querySelector('span:first-child').textContent = drawPile.length === 0 ? 'Rebirth yourself and begin again' : 'Indulge another';
   remainingLabel();
 }
 
@@ -64,7 +64,7 @@ fetch('./cards.json')
     cards = data;
     drawPile = shuffle(cards);
     drawButton.disabled = false;
-    statusText.textContent = '78 cards ready · no repeats until reshuffle';
+    statusText.textContent = '78 whispers in perfect order · the heart of gwunt cards make no mistakes';
   })
   .catch(() => {
     drawButton.disabled = true;
